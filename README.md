@@ -17,7 +17,7 @@ Tahmin edilen PM2.5 değerleri, **US EPA** standartlarına göre **Hava Kalitesi
 - [Google Colab Üzerinde Çalıştırma](#-google-colab-üzerinde-çalıştırma)
 - [Değerlendirme ve Karşılaştırma](#-değerlendirme-ve-karşılaştırma)
 - [Gradio Canlı Tahmin Paneli](#-gradio-canlı-tahmin-paneli)
-- [Proje Ekibi](#-proje-ekibi)
+  
 
 ---
 
